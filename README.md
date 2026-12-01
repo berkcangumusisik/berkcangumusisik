@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/header.svg" width="100%" alt="Berkcan Gümüşışık: Full Stack Developer and AI Builder" />
