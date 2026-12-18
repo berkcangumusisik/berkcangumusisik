@@ -1,6 +1,7 @@
 
 <div align="center">
 
+
 <img src="assets/header.svg" width="100%" alt="Berkcan Gümüşışık: Full Stack Developer and AI Builder" />
 
 <a href="https://www.berkcangumusisik.com/"><img src="https://img.shields.io/badge/Website-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
