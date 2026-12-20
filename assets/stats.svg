@@ -35,7 +35,7 @@
   <rect x="24" y="146" width="222" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.025" stroke="#253041"/>
   <circle cx="56" cy="178" r="18" fill="#8B5CF6" fill-opacity="0.12"/>
   <path transform="translate(48 170)" fill="#8B5CF6" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
-  <text class="sans" x="86" y="177" font-size="24" font-weight="800" fill="#E6EDF3">101</text>
+  <text class="sans" x="86" y="177" font-size="24" font-weight="800" fill="#E6EDF3">102</text>
   <text class="sans" x="86" y="196" font-size="12.5" fill="#8B949E">Public Repos</text>
 </g>
 <g class="fade" style="animation-delay:0.51s">
