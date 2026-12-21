@@ -21,7 +21,7 @@
   <rect x="24" y="72" width="222" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.025" stroke="#253041"/>
   <circle cx="56" cy="104" r="18" fill="#FFD33D" fill-opacity="0.12"/>
   <path transform="translate(48 96)" fill="#FFD33D" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
-  <text class="sans" x="86" y="103" font-size="24" font-weight="800" fill="#E6EDF3">681</text>
+  <text class="sans" x="86" y="103" font-size="24" font-weight="800" fill="#E6EDF3">682</text>
   <text class="sans" x="86" y="122" font-size="12.5" fill="#8B949E">Total Stars</text>
 </g>
 <g class="fade" style="animation-delay:0.27s">
